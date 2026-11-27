@@ -116,6 +116,7 @@ nnoremap x "_x
 nnoremap <leader>p "dp
 nnoremap <leader>P "dP
 nnoremap <leader>q :bd<CR>
+nnoremap <Tab> <C-w><C-w>
 " tabs mapping
 nmap <leader>1 <Plug>AirlineSelectTab1
 nmap <leader>2 <Plug>AirlineSelectTab2
@@ -137,7 +138,6 @@ map <leader>- :tabclose<cr>
 map <leader>l :tabn<cr>
 map <leader>h :tabp<cr>
 map <expr><leader>m printf(":\<C-u>%dtabm\n", (tabpagenr() > v:count) ? v:count - 1 : v:count)
-map <Tab> <C-w><C-w>
 let g:lasttab = 1
 nmap <leader>e :exe "tabn ".g:lasttab<CR>
 au TabLeave * let g:lasttab = tabpagenr()
